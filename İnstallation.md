@@ -9,6 +9,6 @@ Write router image to your sd card.
 
 ![](https://www.dijitaller.com/wp-content/uploads/2016/01/16.jpg)
 
-Change your local network configuration to 10.0.0.0/24 on Modem or Router to access WDRS via ssh. Mostly Router or Modem providers using 192.168.2.1/24 or 192.168.1.1/24 on local network. At current do not forget change router or modem ip address change your local network block you can disable DHCP server on your router or modem. 
+Change your local network configuration to 10.0.0.0/24 on Modem or Router to access WDRS via ssh. Mostly Router or Modem providers using 192.168.2.1/24 or 192.168.1.1/24 on local network. At current do not forget change router or modem ip address change your local network block you can disable DHCP server on your router or modem. For example if your modem ip address like 192.168.2.1 you can replace with 10.0.0.1 .
 
 ------
